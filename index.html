@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced To-Do List</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1><i class="fas fa-tasks"></i> TaskMaster</h1>
+            <div class="stats">
+                <span id="totalTasks">0</span> tasks | 
+                <span id="completedTasks">0</span> completed
+            </div>
+        </header>
+        
+        <div class="input-container">
+            <input type="text" id="taskInput" placeholder="What needs to be done?" autofocus>
+            <button id="addTaskBtn" class="primary-btn">
+                <i class="fas fa-plus"></i> Add
+            </button>
+        </div>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+        
+        <ul id="taskList"></ul>
+        
+        <div class="empty-state" id="emptyState">
+            <img src="assets/empty-state.svg" alt="No tasks" class="empty-img">
+            <p>No tasks yet! Add one above.</p>
+        </div>
+    </div>
+    
+    <footer class="app-footer">
+        <p>Double-click to edit tasks</p>
+        <p>Made with <i class="fas fa-heart"></i> using Vanilla JS</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
